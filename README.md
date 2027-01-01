@@ -8,7 +8,7 @@ Economics & Mathematics graduate (LUMS, 2026) working at the intersection of bus
 ## Projects
 
 - **[Electricity Subsidies, Cost Recovery and Household Incidence in Pakistan](https://github.com/tabish-1610/electricity-subsidies-pakistan)**: senior project. A fixed-effects panel regression on DISCO recovery rates (2015–2024) plus household-level subsidy reconstruction. Subsidies showed no effect on recovery; higher tariffs and unemployment significantly reduced it.
-- **[Bank Alfalah: Branches of the Future](https://github.com/tabish-1610/case-at-lums-bank-alfalah)**: Case at LUMS national consulting competition, top 8 of 100+ teams. Kiosks, staff engagement and a comfort banking zone to lift in-branch satisfaction, backed by our own survey and a costed income-statement model.
+- **[Bank Alfalah: Branches of the Future](https://github.com/tabish-1610/case-at-lums-bank-alfalah)**: Case at LUMS national consulting competition, finalist among 70+ teams. Kiosks, staff engagement and a comfort banking zone to lift in-branch satisfaction, backed by our own survey and a costed income-statement model.
 - **[Business Analytics in Python](https://github.com/tabish-1610/business-analytics-python)**: car price prediction (OLS regression, 83% of price variation explained on test data), film-success drivers for a studio decision, and NBA team benchmarking. Built with pandas, statsmodels and scikit-learn.
 
 ## Contact
